@@ -1,0 +1,445 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+}
+
+
+/*Estilização global*/
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+
+a {
+    color: black;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+
+button {
+    cursor: pointer;
+    /* Mudar o icone de ação */
+    font-size: 18px;
+    font-weight: 500;
+    padding: 10px 30px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    background-color: #1f1f1f;
+}
+
+.paragrafo {
+    font-size: 20px;
+    color: #4e4b59;
+    font-weight: 400;
+    line-height: 150%;
+}
+
+.titulo {
+    color: #1f1f1f;
+    font-size: 120px;
+    font-weight: 500;
+}
+
+.titulo-secundario {
+    color: #1f1f1f;
+    font-size: 50px;
+    font-weight: 500;
+}
+
+.titulo-servico {
+    color: #1f1f1f;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+/*Estilizando nosso cabeçalho*/
+.cabecalho {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.links-navegacao {
+    font-weight: 600;
+    list-style-type: none;
+    gap: 50px;
+    /*Colocar um Intervalo (espaço)*/
+    display: flex;
+
+}
+
+/*Estilizando o conteudo principal - main */
+main {
+    padding: 40px 0px;
+}
+
+/*Estilizando a seção de apresentação */
+.descricao-servico {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.descricao-servico-texto {
+    width: 65%;
+}
+
+.descricao-servico-texto p {
+    width: 60%;
+    margin-top: 25px;
+}
+
+.numeros-projetos {
+    display: flex;
+    gap: 20px;
+}
+
+.efeito-numero {
+    display: block;
+    font-size: 52px;
+    margin-bottom: 15px;
+}
+
+.button-principal {
+    font-size: 22px;
+    padding: 20px 45px;
+}
+
+.apresentacao-numeros-marca {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.quantidades-projetos {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-around;
+}
+
+/* Estilizando a seção de serviços */
+.titulo-tracejado {
+    gap: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.titulo-tracejado hr {
+    width: 90px;
+    border: none;
+    background-color: #1f1f1f;
+}
+
+.tipos-servicos {
+    margin-top: 50px;
+    gap: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.servico {
+    gap: 30px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.servico-texto p {
+    margin-top: 15px;
+}
+
+.servico-principais {
+    margin: 120px 0px;
+}
+
+/* Estilizando a seção de projeções de serviços */
+.projecao {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+}
+
+/* (>)Seleciona as imagens, somente dentro da div.projecao */
+.projecao>img {
+    width: 800px;
+    height: 700px;
+    object-fit: cover;
+    object-position: right;
+    transition: 0.8s;
+}
+
+.projecao>img:hover {
+    object-position: left;
+}
+
+.projecao-texto {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-around;
+}
+
+.dropdown {
+    width: 100%;
+    padding: 30px 0px;
+    border-bottom: 2px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Estilizando a seção de passos */
+.passo-simples {
+    gap: 30px;
+    display: flex;
+}
+
+.passo-icone {
+    gap: 15px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.passo-icone hr {
+    width: 2px;
+    height: 90px;
+    border: none;
+    background-color: #bababa;
+}
+
+.balao {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #1f1f1f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.projecao-passos {
+    gap: 30px;
+}
+
+.passo-texto p {
+    margin-top: 15px;
+}
+
+.projecao-em-etapas {
+    margin: 150px 0px;
+}
+
+/* Estilizando a seção de depoimentos */
+.card {
+    width: 500px;
+    height: 450px;
+    color: white;
+    padding: 30px 50px;
+    border-radius: 8px;
+    background-color: #1f1f1f;
+}
+
+.texto-branco,
+.nome-cliente {
+    color: white;
+    display: block;
+    font-size: 24px;
+}
+
+.texto-cinza {
+    color: #8c8a97;
+}
+
+.clientes img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50px;
+}
+
+.clientes {
+    gap: 15px;
+    display: flex;
+    margin-top: 20px;
+}
+
+.aspas {
+    font-size: 120px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.depoimento-clientes {
+    gap: 40px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 5px;
+    padding: 30px 0px 0px 30px;
+    background-color: white;
+}
+
+.conteudo-secao-clientes {
+    width: 100%;
+    gap: 30px;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.slide {
+    padding: 15px;
+    margin-right: 20px;
+    background-color: #f1f0f5;
+}
+
+.slide:last-child {
+    transform: rotate(180deg);
+}
+
+.nossos-clientes {
+    gap: 50px;
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+    position: relative;
+}
+
+.nossos-clientes > img {
+    border-radius: 5px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    width: 50%;
+    z-index: -1;
+}
+
+.nossos-clientes h2 {
+    width: 30%;
+    margin-right: 50px;
+}
+
+/* Estilizando a seção de contatos */
+.contato {
+    margin-top: 30px;
+    gap: 30px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+}
+
+/* Pegar todos os itens dentro da classe .contato */
+.contato>* {
+    width: 40%;
+    text-align: center;
+}
+
+form {
+    background-color: white;
+    width: 50% !important;
+    /* Forçar o valor acima de qualquer outro */
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0px -20px 20px #ddd;
+    position: absolute;
+    bottom: -120px;
+}
+
+form input {
+    width: 60%;
+    border: none;
+    font-size: 20px;
+}
+
+/* Remover a borda quando o campo está inspecionando */
+input:focus {
+    outline: none;
+}
+
+/*estilizando o Rodapé*/
+footer {
+    margin-top: 30px;
+    padding: 120px 0px 60px;
+    background-color: #1f1f1f;
+}
+
+footer .container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.redes-sociais {
+    display: flex;
+}
+
+.rede-social-icon {
+    padding: 10px;
+    border-radius: 5px;
+    margin-right: 10px;
+    background-color: #4e4b59;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.vivadecor {
+    width: 400px;
+    gap: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.vivadecor>img {
+    width: 200px;
+    filter: invert(100%);
+}
+
+.links-rodape {
+    list-style-type: none;
+}
+
+.rodape-coluna,
+.rodape-coluna ul {
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Ajustando a posição dos itens da primeira seção */
+.position-elementos {
+    position: relative;
+}
+
+.position-elementos>img {
+    margin-right: 80px;
+}
+
+.position-elementos button {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    z-index: 1;
+    height: 160px;
+}
+
+.contorno-quadrado {
+    width: 200px;
+    height: 200px;
+    border-radius: 8px;
+    border: 2px solid #1f1f1f ;
+    position: absolute;
+    top: -25px;
+    left: -25px;
+    z-index: -1;
+}
